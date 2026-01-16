@@ -1,72 +1,115 @@
-# Future_Prediction
-# Career Prediction ML App
+## Future_Prediction – Career Prediction ML App
+## Hackathon Information
 
-This is a machine learning-powered web application that predicts a user's future career based on several factors like education, subjects of interest, tech-savviness, financial status, and more. The model is trained using XGBoost and SVM in an ensemble, and the interface is built with Streamlit.
+This project was developed during the KLE Hackathon, an 8-hour intensive hackathon, focusing on building a practical and intelligent solution within a strict time limit.
 
----
+## Project Overview
 
-## Project Files
+Future_Prediction is a machine learning–based web application that predicts a user’s future career path based on multiple personal, academic, and skill-related factors. The application aims to assist students and professionals in making informed career decisions using data-driven insights.
 
-- model_training.py         -> Trains the model and saves necessary objects (model, encoders, etc.)
-- app.py                    -> Streamlit UI to take input and show career prediction
-- xceldoc.csv               -> Cleaned input dataset
-- trained_model.pkl         -> Trained ensemble model
-- tfidf_vectorizer.pkl      -> TF-IDF vectorizer for text features
-- scaler.pkl                -> StandardScaler for numerical features
-- label_encoder.pkl         -> LabelEncoder for target classes
-- ohe_objects.pkl           -> List of OneHotEncoders for categorical features
-- requirements.txt          -> List of required Python libraries
-- README.md                 -> This file
+The model uses an ensemble of XGBoost and Support Vector Machine (SVM) algorithms to improve prediction accuracy. A Streamlit-based web interface allows users to interact with the model easily.
 
----
+## Key Features
 
-## How to Run
+Career prediction using machine learning
 
-1. Clone this repository  
-2. Install dependencies using `pip install -r requirements.txt`  
-3. (Optional) Run `model_training.py` to train your model and generate `.pkl` files  
-4. Launch the app with `streamlit run app.py`
+Ensemble model combining XGBoost and SVM
 
----
+User-friendly Streamlit web interface
 
-## Input Features for Prediction
+Supports both numerical and text-based inputs
 
-- Age  
-- Highest Education Level  
-- Preferred Subjects  
-- Academic Performance (CGPA or %)  
-- Preferred Work Environment  
-- Risk-Taking Ability  
-- Tech-Savviness  
-- Financial Stability (1 to 10)
+Fast predictions suitable for real-time usage
 
----
+## Machine Learning Approach
+
+Algorithms Used:
+
+XGBoost
+
+Support Vector Machine (SVM)
+
+Preprocessing Techniques:
+
+TF-IDF Vectorization for text features
+
+OneHotEncoding for categorical data
+
+Standard Scaling for numerical features
+
+Label Encoding for target classes
+
+🛠️ Technology Stack
+
+Programming Language: Python
+
+Libraries & Frameworks:
+
+Scikit-learn
+
+XGBoost
+
+Streamlit
+
+Pandas
+
+NumPy
+
+📂 Project Structure
+Future_Prediction/
+
+├── model_training.py
+
+├── app.py
+
+├── xceldoc.csv
+
+├── trained_model.pkl
+
+├── tfidf_vectorizer.pkl
+
+├── scaler.pkl
+
+├── label_encoder.pkl
+
+├── ohe_objects.pkl
+
+├── requirements.txt
+
+└── README.md
 
 ## Output
 
-The model predicts a possible career path based on the inputs. Examples include:
+The application predicts a suitable career path such as:
 
-- Software Engineer  
-- Data Scientist  
-- Entrepreneur  
-- Teacher  
-- Artist  
-... and more
+Software Engineer
 
----
+Data Scientist
 
-## Technologies Used
+Entrepreneur
 
-- Python  
-- Scikit-learn  
-- XGBoost  
-- Streamlit  
-- Pandas / NumPy  
-- TfidfVectorizer  
-- OneHotEncoder / LabelEncoder / StandardScaler
+Teacher
 
----
+Artist
 
-## License
+And more
 
-This project is free and open-source.
+## Learning Outcomes
+
+Practical implementation of ML ensemble models
+
+Feature engineering and preprocessing
+
+Building ML-powered web applications using Streamlit
+
+Working under time constraints in a hackathon environment
+
+## Future Enhancements
+
+Integration of more career options
+
+Improved dataset and feature expansion
+
+Model explainability using SHAP
+
+Cloud deployment for wider accessibility
